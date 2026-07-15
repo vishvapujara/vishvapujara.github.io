@@ -1,0 +1,1 @@
+- [vishvapujara archisim migration](project_vishvapujara_migration.md) — design migration plan context; 4 palettes → 2 archisim themes; popatkaran.css workaround; 42 components; bracket/prefix patterns retained
